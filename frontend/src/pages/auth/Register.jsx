@@ -49,7 +49,7 @@ function Register() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:8080/api/customers/register",
+        "https://boutique-management-system-production-15d8f0bd.up.railway.app/api/customers/register",
         {
           method: "POST",
           headers: {

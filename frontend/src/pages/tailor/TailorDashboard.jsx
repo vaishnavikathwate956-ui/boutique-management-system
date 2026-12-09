@@ -37,7 +37,7 @@ function TailorDashboard() {
         }
 
         const response = await fetch(
-          `http://localhost:8080/api/orders/tailor/${tailorId}`
+          `https://boutique-management-system-production-15d8f0bd.up.railway.app/api/orders/tailor/${tailorId}`
         );
 
         if (!response.ok) {

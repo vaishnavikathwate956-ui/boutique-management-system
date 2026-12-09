@@ -18,7 +18,7 @@ import {
 import { Link } from "react-router-dom";
 import "./Measurements.css";
 
-const API_URL = "http://localhost:8080/api/measurements";
+const API_URL = "https://boutique-management-system-production-15d8f0bd.up.railway.app/api/measurements";
 
 function Measurements() {
 

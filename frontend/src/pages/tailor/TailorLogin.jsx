@@ -26,7 +26,7 @@ function TailorLogin() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:8080/api/tailors/login",
+        "https://boutique-management-system-production-15d8f0bd.up.railway.app/api/tailors/login",
         {
           method: "POST",
           headers: {

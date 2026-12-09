@@ -45,7 +45,7 @@ function Measurements() {
       return;
     }
 
-    fetch(`http://localhost:8080/api/measurements/${customerId}`)
+    fetch(`https://boutique-management-system-production-15d8f0bd.up.railway.app/api/measurements/${customerId}`)
       .then((response) => {
         if (response.status === 404) {
           return null;
@@ -117,7 +117,7 @@ function Measurements() {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/api/measurements/${customerId}`,
+        `https://boutique-management-system-production-15d8f0bd.up.railway.app/api/measurements/${customerId}`,
         {
           method: "PUT",
           headers: {

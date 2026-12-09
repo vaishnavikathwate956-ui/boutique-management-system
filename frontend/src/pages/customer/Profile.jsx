@@ -49,7 +49,7 @@ function Profile() {
 
       try {
         const response = await fetch(
-          `http://localhost:8080/api/customers/${customerId}`
+          `https://boutique-management-system-production-15d8f0bd.up.railway.app/api/customers/${customerId}`
         );
 
         if (!response.ok) {
@@ -125,7 +125,7 @@ function Profile() {
       setSaved(false);
 
       const response = await fetch(
-        `http://localhost:8080/api/customers/${customerId}`,
+        `https://boutique-management-system-production-15d8f0bd.up.railway.app/api/customers/${customerId}`,
         {
           method: "PUT",
           headers: {

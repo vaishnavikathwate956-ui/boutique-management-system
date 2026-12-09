@@ -15,8 +15,8 @@ import {
 import { Link } from "react-router-dom";
 import "./AssignedOrders.css";
 
-const ORDERS_API = "http://localhost:8080/api/orders/tailor/1";
-const ORDER_UPDATE_API = "http://localhost:8080/api/orders";
+const ORDERS_API = "https://boutique-management-system-production-15d8f0bd.up.railway.app/api/orders/tailor/1";
+const ORDER_UPDATE_API = "https://boutique-management-system-production-15d8f0bd.up.railway.app/api/orders";
 
 function AssignedOrders() {
 

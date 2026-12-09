@@ -23,7 +23,7 @@ function Services() {
 
   // Fetch services from Spring Boot backend
   useEffect(() => {
-    fetch("http://localhost:8080/api/services")
+    fetch("https://boutique-management-system-production-15d8f0bd.up.railway.app/api/services")
       .then((response) => {
         if (!response.ok) {
           throw new Error("Failed to fetch services");

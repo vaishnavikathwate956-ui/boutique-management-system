@@ -18,7 +18,7 @@ import {
 
 import "./ServicesOrders.css";
 
-const API_URL = "http://localhost:8080/api/orders";
+const API_URL = "https://boutique-management-system-production-15d8f0bd.up.railway.app/api/orders";
 
 function ServicesOrders() {
   const [activeTab, setActiveTab] = useState("orders");

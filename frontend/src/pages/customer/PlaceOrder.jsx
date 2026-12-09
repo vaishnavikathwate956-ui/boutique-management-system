@@ -63,7 +63,7 @@ function PlaceOrder() {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/api/orders/${customerId}`,
+        `https://boutique-management-system-production-15d8f0bd.up.railway.app/api/orders/${customerId}`,
         {
           method: "POST",
           headers: {

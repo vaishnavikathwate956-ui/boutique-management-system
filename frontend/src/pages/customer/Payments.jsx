@@ -41,7 +41,7 @@ function Payments() {
 
       try {
         const response = await fetch(
-          `http://localhost:8080/api/payments/${customerId}`
+          `https://boutique-management-system-production-15d8f0bd.up.railway.app/api/payments/${customerId}`
         );
 
         if (!response.ok) {

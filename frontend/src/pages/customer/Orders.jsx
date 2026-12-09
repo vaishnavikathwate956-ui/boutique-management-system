@@ -46,7 +46,7 @@ function Orders() {
       return;
     }
 
-    fetch(`http://localhost:8080/api/orders/${customerId}`)
+    fetch(`https://boutique-management-system-production-15d8f0bd.up.railway.app/api/orders/${customerId}`)
       .then((response) => {
         if (!response.ok) {
           throw new Error("Unable to load your orders.");

@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 import "./OrderProgress.css";
 
-const API = "http://localhost:8080/api";
+const API = "https://boutique-management-system-production-15d8f0bd.up.railway.app/api";
 
 function OrderProgress() {
   const [search, setSearch] = useState("");

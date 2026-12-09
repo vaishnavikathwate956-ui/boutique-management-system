@@ -20,7 +20,7 @@ function Login() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:8080/api/customers/login",
+        "https://boutique-management-system-production-15d8f0bd.up.railway.app/api/customers/login",
         {
           method: "POST",
           headers: {

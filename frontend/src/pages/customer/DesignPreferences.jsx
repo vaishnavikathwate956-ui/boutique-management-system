@@ -19,7 +19,7 @@ import {
 import { Link, useLocation } from "react-router-dom";
 import "./DesignPreferences.css";
 
-const API_URL = "http://localhost:8080/api/design-preferences";
+const API_URL = "https://boutique-management-system-production-15d8f0bd.up.railway.app/api/design-preferences";
 
 function DesignPreferences() {
   const location = useLocation();

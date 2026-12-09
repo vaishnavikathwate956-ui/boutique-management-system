@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 import "./Pricing.css";
 
-const API_URL = "http://localhost:8080/api/services";
+const API_URL = "https://boutique-management-system-production-15d8f0bd.up.railway.app/api/services";
 
 function Pricing() {
   const [search, setSearch] = useState("");

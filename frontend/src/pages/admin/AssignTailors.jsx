@@ -17,8 +17,8 @@ import {
 
 import "./AssignTailors.css";
 
-const TAILORS_API = "http://localhost:8080/api/tailors/available";
-const ORDERS_API = "http://localhost:8080/api/orders";
+const TAILORS_API = "https://boutique-management-system-production-15d8f0bd.up.railway.app/api/tailors/available";
+const ORDERS_API = "https://boutique-management-system-production-15d8f0bd.up.railway.app/api/orders";
 
 function AssignTailors() {
   const [search, setSearch] = useState("");
