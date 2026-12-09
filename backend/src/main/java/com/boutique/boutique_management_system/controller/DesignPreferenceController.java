@@ -9,7 +9,11 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/design-preferences")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://stitch-and-style-deployment.vercel.app",
+    "https://stitch-and-style-deployment-44kc7jqx2.vercel.app"
+})
 public class DesignPreferenceController {
 
     private final DesignPreferenceRepository preferenceRepository;

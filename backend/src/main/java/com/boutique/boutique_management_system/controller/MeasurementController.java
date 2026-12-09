@@ -11,7 +11,11 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/measurements")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://stitch-and-style-deployment.vercel.app",
+    "https://stitch-and-style-deployment-44kc7jqx2.vercel.app"
+})
 public class MeasurementController {
 
     private final MeasurementService measurementService;
