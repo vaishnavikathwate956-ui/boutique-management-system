@@ -1,0 +1,378 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+.progress-page {
+  min-height: 100vh;
+  background: #faf7f2;
+  color: #352321;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Navbar */
+.progress-navbar {
+  min-height: 85px;
+  padding: 15px 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #faf7f2;
+  border-bottom: 1px solid #eadfd6;
+}
+
+.progress-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #702f38;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.progress-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.progress-nav-links a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #796b65;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.progress-nav-links a:hover,
+.progress-nav-links a.active {
+  color: #702f38;
+}
+
+.progress-logout {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #702f38;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Banner */
+.progress-banner {
+  background: #f1e9df;
+  padding: 45px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.progress-eyebrow {
+  color: #a56b66;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0 0 12px;
+}
+
+.progress-banner h1 {
+  font-family: 'Playfair Display', serif;
+  color: #702f38;
+  font-size: 36px;
+  margin: 0 0 10px;
+}
+
+.progress-banner p:last-child {
+  color: #796b65;
+  font-size: 14px;
+  margin: 0;
+}
+
+.progress-banner-icon {
+  color: #a56b66;
+  opacity: 0.8;
+}
+
+/* Content */
+.progress-content {
+  width: 90%;
+  max-width: 1450px;
+  margin: auto;
+  padding: 45px 0 75px;
+}
+
+.progress-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  margin: 0 0 8px;
+}
+
+.progress-heading p {
+  color: #796b65;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Stats */
+.progress-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin: 30px 0 22px;
+}
+
+.progress-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 21px;
+  background: #fff;
+  border: 1px solid #eee5dd;
+  border-radius: 9px;
+  box-shadow: 0 5px 18px rgba(53, 35, 33, 0.04);
+}
+
+.progress-stat-icon {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: #f1e9df;
+  color: #702f38;
+}
+
+.progress-stat-card p {
+  color: #796b65;
+  font-size: 12px;
+  margin: 0 0 6px;
+}
+
+.progress-stat-card h3 {
+  color: #702f38;
+  font-size: 21px;
+  margin: 0;
+}
+
+/* Payment Summary */
+.progress-payment-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.progress-payment-summary > div {
+  padding: 20px 23px;
+  background: #f1e9df;
+  border-radius: 8px;
+}
+
+.progress-payment-summary p {
+  color: #796b65;
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+
+.progress-payment-summary h3 {
+  color: #702f38;
+  font-size: 23px;
+  margin: 0;
+}
+
+/* Orders Section */
+.progress-section {
+  background: #fff;
+  padding: 25px;
+  border: 1px solid #eee5dd;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px rgba(53, 35, 33, 0.04);
+}
+
+.progress-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.progress-section-heading h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  color: #352321;
+  margin: 0 0 7px;
+}
+
+.progress-section-heading p {
+  color: #796b65;
+  font-size: 13px;
+  margin: 0;
+}
+
+.progress-section-heading span {
+  color: #796b65;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* Search */
+.progress-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 450px;
+  box-sizing: border-box;
+  padding: 12px 15px;
+  margin-bottom: 22px;
+  border: 1px solid #e8ddd5;
+  border-radius: 7px;
+  color: #a56b66;
+}
+
+.progress-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #352321;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+/* Table */
+.progress-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.progress-table {
+  width: 100%;
+  min-width: 1250px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.progress-table th {
+  padding: 15px 12px;
+  background: #f7f1eb;
+  color: #702f38;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.progress-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #eee8e2;
+  color: #554642;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.progress-order-id {
+  color: #702f38 !important;
+  font-weight: 700;
+}
+
+.progress-paid {
+  color: #387b54 !important;
+  font-weight: 600;
+}
+
+.progress-remaining {
+  color: #a56b32 !important;
+  font-weight: 600;
+}
+
+.progress-select {
+  max-width: 145px;
+  padding: 9px 8px;
+  border: 1px solid #e8ddd5;
+  border-radius: 5px;
+  background: #faf7f2;
+  color: #554642;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.progress-empty {
+  padding: 30px !important;
+  text-align: center;
+  color: #796b65 !important;
+}
+
+/* Footer */
+.progress-footer {
+  padding: 22px 5%;
+  border-top: 1px solid #eadfd6;
+  text-align: center;
+  color: #796b65;
+  font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .progress-navbar {
+    flex-wrap: wrap;
+  }
+
+  .progress-nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .progress-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .progress-banner {
+    padding: 35px 6%;
+  }
+
+  .progress-banner h1 {
+    font-size: 27px;
+  }
+
+  .progress-banner-icon {
+    display: none;
+  }
+
+  .progress-content {
+    width: 92%;
+    padding-top: 30px;
+  }
+
+  .progress-stats,
+  .progress-payment-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .progress-section {
+    padding: 16px;
+  }
+
+  .progress-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .progress-search {
+    max-width: none;
+  }
+}

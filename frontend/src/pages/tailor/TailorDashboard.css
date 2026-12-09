@@ -1,0 +1,524 @@
+
+/* MAIN */
+
+.tailor-dashboard {
+  min-height: 100vh;
+  background: #faf7f2;
+  color: #352321;
+  font-family: "DM Sans", sans-serif;
+}
+
+.tailor-main {
+  width: 100%;
+  max-width: 1440px;
+  margin: auto;
+  padding: 42px 7% 65px;
+}
+
+/* NAVBAR */
+
+.tailor-navbar {
+  min-height: 82px;
+  padding: 0 7%;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 12px rgba(53, 35, 33, 0.06);
+}
+
+.tailor-logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #702f38;
+  text-decoration: none;
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.tailor-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.tailor-nav-links a {
+  text-decoration: none;
+  color: #796b65;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.tailor-nav-links a:hover,
+.tailor-nav-links a.active {
+  color: #702f38;
+}
+
+.tailor-nav-links .tailor-logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border: 1px solid #702f38;
+  border-radius: 6px;
+  color: #702f38;
+}
+
+.tailor-nav-links .tailor-logout-btn:hover {
+  background: #702f38;
+  color: white;
+}
+
+/* WELCOME SECTION */
+
+.tailor-welcome {
+  min-height: 300px;
+  padding: 45px 55px;
+  background: #f1e9df;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+}
+
+.tailor-welcome-content {
+  max-width: 650px;
+}
+
+.tailor-eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: #a56b66;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.tailor-welcome h1 {
+  margin: 0 0 14px;
+  color: #352321;
+  font-family: "Playfair Display", serif;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.tailor-welcome h1 span {
+  color: #702f38;
+}
+
+.tailor-welcome-content > p {
+  max-width: 560px;
+  margin: 0 0 25px;
+  color: #796b65;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.tailor-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 21px;
+  background: #702f38;
+  border: 1px solid #702f38;
+  border-radius: 6px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.tailor-primary-btn:hover {
+  background: #54232b;
+  transform: translateY(-2px);
+}
+
+.tailor-welcome-decoration {
+  width: 230px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: #702f38;
+}
+
+.tailor-decoration-circle {
+  width: 145px;
+  height: 145px;
+  border: 1px solid rgba(112, 47, 56, 0.35);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tailor-decoration-circle svg {
+  stroke-width: 1.4;
+}
+
+.tailor-decoration-star {
+  position: absolute;
+  top: 0;
+  right: 20px;
+  font-size: 34px;
+  color: #a56b66;
+}
+
+.tailor-welcome-decoration p {
+  margin: 15px 0 0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* SECTION HEADINGS */
+
+.tailor-overview,
+.tailor-assigned-orders {
+  margin-top: 52px;
+}
+
+.tailor-section-heading {
+  margin-bottom: 23px;
+}
+
+.tailor-section-heading h2 {
+  margin: 0 0 8px;
+  color: #352321;
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+}
+
+.tailor-section-heading p {
+  margin: 0;
+  color: #796b65;
+  font-size: 13px;
+}
+
+/* STATISTICS */
+
+.tailor-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 19px;
+}
+
+.tailor-stat-card {
+  min-height: 120px;
+  padding: 22px 18px;
+  background: #fff;
+  border: 1px solid #eee6df;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 3px 12px rgba(53, 35, 33, 0.04);
+  transition: 0.3s;
+}
+
+.tailor-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 18px rgba(53, 35, 33, 0.08);
+}
+
+.tailor-stat-icon {
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tailor-stat-burgundy {
+  background: #f3e6e7;
+  color: #702f38;
+}
+
+.tailor-stat-rose {
+  background: #f5e9e5;
+  color: #a56b66;
+}
+
+.tailor-stat-orange {
+  background: #fff1df;
+  color: #ad783a;
+}
+
+.tailor-stat-green {
+  background: #eaf1e9;
+  color: #58765b;
+}
+
+.tailor-stat-card h3 {
+  margin: 0 0 5px;
+  color: #352321;
+  font-size: 26px;
+}
+
+.tailor-stat-card p {
+  margin: 0;
+  color: #796b65;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* ORDERS HEADING */
+
+.tailor-orders-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.tailor-view-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 3px;
+  color: #702f38;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.tailor-view-all:hover {
+  color: #a56b66;
+}
+
+/* ORDERS TABLE */
+
+.tailor-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #eee6df;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(53, 35, 33, 0.04);
+}
+
+.tailor-order-table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.tailor-order-table thead {
+  background: #f1e9df;
+}
+
+.tailor-order-table th {
+  padding: 17px 20px;
+  color: #702f38;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.tailor-order-table td {
+  padding: 18px 20px;
+  color: #796b65;
+  font-size: 13px;
+  border-bottom: 1px solid #f0ebe6;
+  white-space: nowrap;
+}
+
+.tailor-order-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tailor-order-table tbody tr:hover {
+  background: #fcfaf7;
+}
+
+.tailor-order-table .tailor-order-id {
+  color: #702f38;
+  font-weight: 700;
+}
+
+.tailor-customer-name {
+  color: #352321 !important;
+  font-weight: 600;
+}
+
+/* STATUS BADGES */
+
+.tailor-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 12px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.tailor-status-completed {
+  background: #e8f2e8;
+  color: #48734b;
+}
+
+.tailor-status-pending {
+  background: #fff2df;
+  color: #a56b28;
+}
+
+.tailor-status-progress {
+  background: #f3e6e7;
+  color: #702f38;
+}
+
+/* INFORMATION NOTE */
+
+.tailor-info-note {
+  margin-top: 25px;
+  padding: 19px 22px;
+  background: #f1e9df;
+  border-left: 4px solid #a56b66;
+  border-radius: 7px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.tailor-note-icon {
+  color: #a56b66;
+  padding-top: 2px;
+}
+
+.tailor-info-note h3 {
+  margin: 0 0 6px;
+  color: #702f38;
+  font-size: 14px;
+}
+
+.tailor-info-note p {
+  margin: 0;
+  color: #796b65;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* FOOTER */
+
+.tailor-footer {
+  padding: 27px 20px;
+  background: #fff;
+  border-top: 1px solid #eee6df;
+  text-align: center;
+}
+
+.tailor-footer h3 {
+  margin: 0 0 8px;
+  color: #702f38;
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  letter-spacing: 2px;
+}
+
+.tailor-footer p {
+  margin: 0;
+  color: #796b65;
+  font-size: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+  .tailor-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tailor-main,
+  .tailor-navbar {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+}
+
+@media (max-width: 768px) {
+  .tailor-navbar {
+    padding-top: 17px;
+    padding-bottom: 17px;
+    flex-direction: column;
+    gap: 17px;
+  }
+
+  .tailor-nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 22px;
+  }
+
+  .tailor-welcome {
+    padding: 35px 28px;
+  }
+
+  .tailor-welcome h1 {
+    font-size: 34px;
+  }
+
+  .tailor-welcome-decoration {
+    width: 160px;
+  }
+
+  .tailor-decoration-circle {
+    width: 115px;
+    height: 115px;
+  }
+}
+
+@media (max-width: 550px) {
+  .tailor-main {
+    padding-top: 25px;
+    padding-bottom: 45px;
+  }
+
+  .tailor-welcome {
+    padding: 30px 22px;
+  }
+
+  .tailor-welcome h1 {
+    font-size: 29px;
+  }
+
+  .tailor-welcome-decoration {
+    display: none;
+  }
+
+  .tailor-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tailor-stat-card {
+    min-height: 100px;
+  }
+
+  .tailor-orders-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tailor-info-note {
+    padding: 16px;
+  }
+
+  .tailor-nav-links {
+    gap: 13px;
+  }
+
+  .tailor-nav-links a {
+    font-size: 12px;
+  }
+}

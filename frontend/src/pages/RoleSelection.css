@@ -1,0 +1,125 @@
+
+.role-page {
+  min-height: 100vh;
+  background: #faf7f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+  font-family: "DM Sans", sans-serif;
+}
+
+.role-container {
+  width: 100%;
+  max-width: 950px;
+  text-align: center;
+}
+
+.role-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #702f38;
+  text-decoration: none;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 35px;
+}
+
+.role-subtitle {
+  color: #a56b66;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.role-container h1 {
+  color: #352321;
+  font-family: "Playfair Display", serif;
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.role-description {
+  color: #796b65;
+  margin-bottom: 40px;
+}
+
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.role-card {
+  background: #ffffff;
+  border: 1px solid #eee4da;
+  padding: 32px 25px;
+  text-decoration: none;
+  color: #352321;
+  text-align: left;
+  transition: 0.3s ease;
+}
+
+.role-card:hover {
+  border-color: #a56b66;
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(53, 35, 33, 0.08);
+}
+
+.role-icon {
+  width: 55px;
+  height: 55px;
+  background: #f1e9df;
+  color: #702f38;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.role-card h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.role-card p {
+  color: #796b65;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 48px;
+}
+
+.role-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #702f38;
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 18px;
+}
+
+.role-back {
+  display: inline-block;
+  margin-top: 35px;
+  color: #796b65;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.role-back:hover {
+  color: #702f38;
+}
+
+@media (max-width: 600px) {
+  .role-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .role-container h1 {
+    font-size: 30px;
+  }
+}

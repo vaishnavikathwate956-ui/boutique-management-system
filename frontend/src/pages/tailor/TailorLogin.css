@@ -1,0 +1,188 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+.tailor-auth-page {
+  min-height: 100vh;
+  background: #f1e9df;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 15px;
+  font-family: 'DM Sans', sans-serif;
+  color: #352321;
+}
+
+.tailor-auth-page *,
+.tailor-auth-page *::before,
+.tailor-auth-page *::after {
+  box-sizing: border-box;
+}
+
+.tailor-auth-card {
+  background: #faf7f2;
+  width: 100%;
+  max-width: 470px;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 35px rgba(53, 35, 33, 0.10);
+  border: 1px solid #eee4dc;
+}
+
+.tailor-auth-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #702f38;
+  margin-bottom: 30px;
+}
+
+.tailor-auth-logo h2 {
+  font-size: 18px;
+  letter-spacing: 1.5px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.tailor-auth-subtitle {
+  text-align: center;
+  color: #a56b66;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.tailor-auth-card h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 500;
+  text-align: center;
+  color: #352321;
+  margin: 0 0 12px;
+}
+
+.tailor-auth-description {
+  text-align: center;
+  color: #796b65;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0 0 28px;
+}
+
+.tailor-auth-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.tailor-auth-card label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #594744;
+  margin-bottom: 9px;
+}
+
+.tailor-auth-card input {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #d8c3b7;
+  background: #fff;
+  border-radius: 5px;
+  padding: 0 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: #352321;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+.tailor-auth-card input:focus {
+  border-color: #702f38;
+  box-shadow: 0 0 0 3px rgba(112, 47, 56, 0.08);
+}
+
+.tailor-auth-card input::placeholder {
+  color: #a99a93;
+}
+
+.tailor-password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.tailor-password-wrapper input {
+  padding-right: 45px;
+}
+
+.tailor-eye-button {
+  position: absolute;
+  right: 12px;
+  top: 0;
+  height: 48px;
+  border: none;
+  background: transparent;
+  color: #796b65;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tailor-eye-button:hover {
+  color: #702f38;
+}
+
+.tailor-auth-button {
+  width: 100%;
+  min-height: 49px;
+  background: #702f38;
+  color: white;
+  border: 1px solid #702f38;
+  border-radius: 5px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 8px;
+}
+
+.tailor-auth-button:hover {
+  background: #352321;
+  border-color: #352321;
+  transform: translateY(-2px);
+}
+
+.tailor-back-home {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: #702f38;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 25px;
+  transition: 0.3s ease;
+}
+
+.tailor-back-home:hover {
+  color: #a56b66;
+}
+
+@media (max-width: 480px) {
+  .tailor-auth-card {
+    padding: 30px 22px;
+  }
+
+  .tailor-auth-logo h2 {
+    font-size: 15px;
+  }
+
+  .tailor-auth-card h1 {
+    font-size: 31px;
+  }
+}

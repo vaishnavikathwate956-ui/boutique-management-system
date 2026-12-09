@@ -1,0 +1,493 @@
+
+.design-page {
+  min-height: 100vh;
+  background: #faf7f2;
+  color: #352321;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* Navbar */
+
+.design-navbar {
+  min-height: 85px;
+  padding: 15px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #faf7f2;
+  border-bottom: 1px solid #e9dfd4;
+}
+
+.design-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #702f38;
+  text-decoration: none;
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.design-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.design-nav-links a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #594744;
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.3s;
+  white-space: nowrap;
+}
+
+.design-nav-links a:hover,
+.design-nav-links .design-active-link {
+  color: #702f38;
+  font-weight: 700;
+}
+
+.design-logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 15px;
+  background: #702f38;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* Intro */
+
+.design-intro {
+  min-height: 300px;
+  padding: 65px 20px;
+  text-align: center;
+  background: #f1e9df;
+}
+
+.design-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #a56b66;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.design-intro h1 {
+  margin: 20px 0 15px;
+  font-family: "Playfair Display", serif;
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.design-intro h1 span {
+  color: #702f38;
+  font-style: italic;
+}
+
+.design-intro > p:last-child {
+  max-width: 550px;
+  margin: 0 auto;
+  color: #796b65;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Main Content */
+
+.design-content {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 65px 25px 80px;
+}
+
+.design-heading {
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.design-heading .design-eyebrow {
+  margin-bottom: 12px;
+}
+
+.design-heading h2 {
+  margin: 0 0 10px;
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.design-heading > p:last-child {
+  color: #796b65;
+  font-size: 13px;
+}
+
+/* Cards */
+
+.design-card {
+  margin-bottom: 25px;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #eee5dc;
+  box-shadow: 0 5px 20px rgba(53, 35, 33, 0.035);
+}
+
+.design-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.design-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5ece8;
+  color: #702f38;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.design-card-heading h3 {
+  margin: 0 0 6px;
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.design-card-heading p {
+  margin: 0;
+  color: #796b65;
+  font-size: 12px;
+}
+
+/* Form Fields */
+
+.design-fields {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.design-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.design-field label {
+  color: #594744;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.design-field input,
+.design-field select,
+.design-field textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #e5d9cf;
+  border-radius: 3px;
+  outline: none;
+  background: #fff;
+  color: #352321;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.design-field input:focus,
+.design-field select:focus,
+.design-field textarea:focus {
+  border-color: #a56b66;
+}
+
+.design-field textarea {
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.design-field select {
+  cursor: pointer;
+}
+
+/* Colour Selection */
+
+.design-colors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.design-color-option {
+  min-width: 115px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #e9dfd4;
+  background: #fff;
+  color: #594744;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.design-color-option:hover,
+.design-color-option.selected-color {
+  border-color: #702f38;
+  background: #faf7f2;
+}
+
+.design-color-circle {
+  width: 22px;
+  height: 22px;
+  border: 1px solid #e5ded6;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Save Button */
+
+.design-submit-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.design-success {
+  margin: 0;
+  color: #34734c;
+  font-size: 13px;
+  text-align: center;
+}
+
+.design-save-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 210px;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 3px;
+  background: #702f38;
+  color: #fff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.design-save-btn:hover {
+  background: #54232b;
+}
+
+/* Footer */
+
+.design-footer {
+  padding: 35px 20px;
+  background: #352321;
+  color: #fff;
+  text-align: center;
+}
+
+.design-footer h3 {
+  margin: 0 0 8px;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+.design-footer p {
+  color: #d5bdb3;
+  font-size: 12px;
+}
+
+.design-footer span {
+  display: block;
+  margin-top: 20px;
+  color: #b9a39b;
+  font-size: 11px;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .design-navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .design-nav-links {
+    order: 3;
+    width: 100%;
+    padding: 10px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .design-intro h1 {
+    font-size: 38px;
+  }
+
+  .design-heading h2 {
+    font-size: 27px;
+  }
+
+  .design-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .design-card {
+    padding: 22px;
+  }
+
+  .design-nav-links {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .design-intro {
+    padding: 50px 18px;
+  }
+
+  .design-intro h1 {
+    font-size: 33px;
+  }
+
+  .design-content {
+    padding: 45px 15px;
+  }
+
+  .design-card {
+    padding: 18px;
+  }
+
+  .design-card-heading h3 {
+    font-size: 18px;
+  }
+
+  .design-color-option {
+    flex: 1 1 40%;
+  }
+}
+
+/* Reference Design Upload */
+
+.design-upload-area {
+  width: 100%;
+}
+
+.design-upload-box {
+  min-height: 190px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 2px dashed #d9c4ba;
+  background: #faf7f2;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.design-upload-box:hover {
+  border-color: #702f38;
+  background: #f5ece8;
+}
+
+.design-upload-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f1e9df;
+  color: #702f38;
+}
+
+.design-upload-box strong {
+  color: #352321;
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+}
+
+.design-upload-box span {
+  color: #796b65;
+  font-size: 13px;
+}
+
+.design-upload-box small {
+  color: #a56b66;
+  font-size: 11px;
+}
+
+.design-image-preview {
+  margin-top: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.design-image-preview img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border: 1px solid #e5d9cf;
+}
+
+.design-image-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: 100%;
+}
+
+.design-image-details span {
+  color: #594744;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.design-image-details button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border: 1px solid #702f38;
+  background: transparent;
+  color: #702f38;
+  cursor: pointer;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+}
